@@ -16,3 +16,8 @@ def info():
 @app.get("/saudar/<usuario>") 
 def bemvindo(usuario):
    return f"<h1>Bem-vindo, {usuario.capitalize()}!<h1>"
+
+
+@app.get("/quadrado/<int:n>")
+def quadrado(n):
+    return f"{n}² = {n ** 2}"
