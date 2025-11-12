@@ -26,3 +26,8 @@ def quadrado(n):
 @app.get("/home")
 def home():
     return redirect("/")
+
+
+@app.get("/pagina") 
+def pagina(): 
+   return render_template("pagina.html")
