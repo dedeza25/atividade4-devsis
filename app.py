@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, redirect, render_template
 
 app = Flask(__name__)
 
@@ -21,3 +21,8 @@ def bemvindo(usuario):
 @app.get("/quadrado/<int:n>")
 def quadrado(n):
     return f"{n}² = {n ** 2}"
+
+
+@app.get("/home")
+def home():
+    return redirect("/")
